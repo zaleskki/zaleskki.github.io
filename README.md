@@ -3,7 +3,7 @@
 Engineering thesis project — a biometric access control system designed for the bridge entrance of a seagoing vessel, built on **Raspberry Pi**, **Python**, **OpenCV / face_recognition**, **Flask** and **MySQL**.
 
 > Bachelor of Engineering thesis, Faculty of Navigation, Gdynia Maritime University
-> Author: Jakub Załęski · Supervisor: dr hab. inż. Tomasz Neumann, prof. UMG · 2026
+> Author: Jakub Załęski · 2026
 
 ## Overview
 
